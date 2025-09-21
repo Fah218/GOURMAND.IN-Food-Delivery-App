@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>User Account Management</title>
+  <link rel="stylesheet" href="account.css">
+</head>
+<body>
+
+  <div class="account-container">
+    <h1>Welcome to Your Account</h1>
+    <p>Here you can manage your orders, saved addresses, and payment methods.</p>
+
+    <!-- Login/Register Tabs -->
+    <div class="forms-section">
+      <div class="form-card">
+        <h2>Login</h2>
+        <form>
+          <input type="email" placeholder="Email" required />
+          <input type="password" placeholder="Password" required />
+          <button type="submit">Login</button>
+          <a href="#" class="link">Forgot Password?</a>
+        </form>
+      </div>
+
+      <div class="form-card">
+        <h2>Register</h2>
+        <form>
+          <input type="text" placeholder="Full Name" required />
+          <input type="email" placeholder="Email" required />
+          <input type="password" placeholder="Password" required />
+          <button type="submit">Register</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Dashboard Section -->
+    <div class="dashboard">
+      <h2>Account Dashboard</h2>
+      <div class="dashboard-grid">
+        <div class="card">
+          <h3>Order History</h3>
+          <p>View your previous orders and their status.</p>
+        </div>
+        <div class="card">
+          <h3>Saved Addresses</h3>
+          <p>Manage your delivery addresses.</p>
+        </div>
+        <div class="card">
+          <h3>Payment Methods</h3>
+          <p>Save and edit your preferred payment options.</p>
+        </div>
+        <div class="card">
+          <h3>Profile Information</h3>
+          <p>Update your name, email, and contact details.</p>
+        </div>
+        <div class="card">
+          <h3>Notification Preferences</h3>
+          <p>Manage email and SMS alerts.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
